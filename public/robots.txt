@@ -1,0 +1,5 @@
+# Concept demo for a client pitch: the page itself carries <meta name="robots" content="noindex">
+# (index.html), so search engines leave it out. Crawling stays allowed so they can see that tag,
+# and link previews (WhatsApp, Instagram) still work. At launch, just remove the noindex line.
+User-agent: *
+Allow: /
